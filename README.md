@@ -125,6 +125,9 @@ Backend tests:
 ### Business Reports
 <img width="1902" height="890" alt="image" src="https://github.com/user-attachments/assets/db526e2c-b553-4901-8eb4-074b48295bab" />
 
+### Workspace Settings
+<img width="1901" height="735" alt="settings png" src="https://github.com/user-attachments/assets/75e13c11-5e5d-4738-b222-d8f68462a1be" />
+
 ## 🔐 Security & Limitations
 
 MarketMind AI is currently a local MVP and portfolio project.
