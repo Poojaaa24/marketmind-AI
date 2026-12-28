@@ -114,10 +114,10 @@ Backend tests:
 <img width="1913" height="915" alt="analytics png" src="https://github.com/user-attachments/assets/2876217f-71d5-4ce5-a2a5-6638dc998ca0" />
 
 ### Demand Forecasting
-<img width="1902" height="757" alt="forecasting png" src="https://github.com/user-attachments/assets/f0ffa38d-16a7-4126-bf56-7d4f19ba6937" />
+<img width="1915" height="740" alt="forecasting png (2)" src="https://github.com/user-attachments/assets/ec42fa85-1957-46f5-800f-534e8d491cbe" />
 
 ### Inventory Intelligence
-<img width="1915" height="740" alt="inventory png" src="https://github.com/user-attachments/assets/c8132ffb-8454-4e8f-886b-4c4297e7d8d6" />
+<img width="1902" height="757" alt="inventory png" src="https://github.com/user-attachments/assets/dab11e77-c2df-4b08-9683-d6fa4c202094" />
 
 ### Business Recommendations
 <img width="1907" height="910" alt="recommendations png" src="https://github.com/user-attachments/assets/37a65138-a3fe-4fee-bc17-0317c07388e4" />
