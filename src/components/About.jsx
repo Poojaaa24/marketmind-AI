@@ -16,9 +16,9 @@ export default function About() {
             spreadsheets.
           </p>
           <p className="about-content__text">
-            MarketMind AI bridges that gap. Our platform is designed to transform everyday sales
-            and order records into easy-to-read visual insights, demand predictions, and practical
-            next steps so independent shops, cafes, and growing brands can compete with clarity.
+            MarketMind AI bridges that gap. Our platform transforms uploaded sales CSV
+            records into clear visual analytics, baseline-checked demand forecasts,
+            inventory health alerts, and practical rule-based recommendations.
           </p>
 
           <div className="about-checklist">
@@ -28,7 +28,7 @@ export default function About() {
             </div>
             <div className="about-checklist__item">
               <CheckCircleIcon />
-              <span>Focuses on practical revenue, inventory, and customer clarity</span>
+              <span>Focuses on practical sales, inventory, and demand planning clarity</span>
             </div>
           </div>
         </div>

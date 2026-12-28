@@ -1,6 +1,6 @@
 import { BrandLogoIcon } from './Icons'
 
-export default function Footer() {
+export default function Footer({ onOpenWorkspace }) {
   const currentYear = new Date().getFullYear()
 
   return (
@@ -44,7 +44,17 @@ export default function Footer() {
                 <a href="#contact">Contact</a>
               </li>
               <li>
-                <a href="#contact">Get Started</a>
+                <a
+                  href="#workspace"
+                  onClick={(e) => {
+                    if (typeof onOpenWorkspace === 'function') {
+                      e.preventDefault()
+                      onOpenWorkspace()
+                    }
+                  }}
+                >
+                  Open Workspace
+                </a>
               </li>
             </ul>
           </div>
@@ -53,7 +63,7 @@ export default function Footer() {
 
       <div className="container footer__bottom">
         <p>&copy; {currentYear} MarketMind AI. All rights reserved.</p>
-        <p className="footer__note">Frontend UI Prototype &middot; Demonstration Data Only</p>
+        <p className="footer__note">Small Business Intelligence MVP &middot; Local React + FastAPI</p>
       </div>
     </footer>
   )

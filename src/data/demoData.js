@@ -150,34 +150,34 @@ export const FEATURES_LIST = [
   {
     id: 'analytics',
     icon: 'chart',
-    title: 'Smart Sales Analytics',
+    title: 'Real Sales Analytics',
     description:
-      'Track revenue, order volume, and product performance in one clear dashboard without wrestling with complex spreadsheets.',
-    tag: 'Real-Time Clarity',
+      'Calculate actual revenue, units sold, average selling price, product share, and daily or weekly trends directly from your uploaded CSV records.',
+    tag: 'CSV Analytics',
   },
   {
     id: 'forecasting',
     icon: 'spark',
-    title: 'AI Demand Forecasting',
+    title: 'Data-Aware Forecasting',
     description:
-      'Anticipate upcoming seasonal spikes and quiet weeks early so you can plan inventory, staffing, and budgets with confidence.',
-    tag: 'Predictive Planning',
+      'Train and chronologically evaluate product-level Random Forest forecasts against a simple moving-average baseline when sufficient history exists.',
+    tag: 'Forecast Evaluation',
   },
   {
-    id: 'customers',
+    id: 'inventory',
     icon: 'users',
-    title: 'Customer Intelligence',
+    title: 'Inventory Intelligence',
     description:
-      'Discover repeat purchase patterns, top customer segments, and shifting preferences to build stronger loyalty.',
-    tag: 'Audience Insights',
+      'Track latest stock snapshots, reorder levels, estimated days of cover, stockout risks, and transparent reorder guidance when stock columns are provided.',
+    tag: 'Stock Planning',
   },
   {
     id: 'recommendations',
     icon: 'bulb',
     title: 'Business Recommendations',
     description:
-      'Receive plain-language suggestions on what to restock, promote, or bundle next—tailored for small business teams.',
-    tag: 'Actionable Guidance',
+      'Get prioritized, rule-based suggestions backed by actual sales, inventory, and forecast evidence—with clear disclosures when data is missing.',
+    tag: 'Rule-Based Guidance',
   },
 ]
 
@@ -185,16 +185,16 @@ export const ABOUT_HIGHLIGHTS = [
   {
     title: 'Built for Small Teams',
     description:
-      'No dedicated data analyst required. MarketMind AI translates raw store numbers into plain, visual takeaways.',
+      'No dedicated data analyst required. MarketMind AI turns everyday sales CSV files into clear tables, charts, and practical takeaways.',
   },
   {
     title: 'Prevent Overstock & Stockouts',
     description:
-      'Spot fast-moving items before shelves run empty and avoid tying up cash in slow-moving inventory.',
+      'Spot low-stock and out-of-stock risks early using actual stock snapshots, sales pace, and supplier lead times when provided.',
   },
   {
-    title: 'Confident Daily Decisions',
+    title: 'Transparent, Honest Insights',
     description:
-      'Turn scattered sales receipts and order histories into a clear roadmap for sustainable growth.',
+      'Missing columns and short histories are flagged openly rather than replaced with guessed or synthetic numbers.',
   },
 ]

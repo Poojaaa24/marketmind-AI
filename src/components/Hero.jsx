@@ -1,6 +1,6 @@
 import { ArrowRightIcon } from './Icons'
 
-export default function Hero() {
+export default function Hero({ onOpenWorkspace }) {
   return (
     <section id="home" className="hero">
       <div className="hero__glow hero__glow--left" aria-hidden="true" />
@@ -23,10 +23,14 @@ export default function Hero() {
         </p>
 
         <div className="hero__actions">
-          <a href="#contact" className="btn btn--primary btn--lg">
+          <button
+            type="button"
+            className="btn btn--primary btn--lg"
+            onClick={onOpenWorkspace}
+          >
             Get Started
             <ArrowRightIcon />
-          </a>
+          </button>
           <a href="#features" className="btn btn--secondary btn--lg">
             Explore Features
           </a>

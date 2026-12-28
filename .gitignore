@@ -32,3 +32,31 @@ dist-ssr
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Python environments
+ml/venv/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local database and uploaded business data
+ml/data/marketmind.db
+ml/data/uploads/
+
+# Generated visualizations
+ml/data/*.png
+
+# Playwright artifacts
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Coverage
+coverage/
+
+# Generated Python visualizations
+ml/*.png

@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { NAV_LINKS } from '../data/demoData'
 import { BrandLogoIcon, MenuIcon } from './Icons'
 
-export default function Navbar() {
+export default function Navbar({ onOpenWorkspace }) {
   const [menuOpen, setMenuOpen] = useState(false)
 
   const handleLinkClick = () => {
@@ -28,9 +28,13 @@ export default function Navbar() {
         </nav>
 
         <div className="navbar__actions">
-          <a href="#contact" className="btn btn--primary navbar__cta">
+          <button
+            type="button"
+            className="btn btn--primary navbar__cta"
+            onClick={onOpenWorkspace}
+          >
             Get Started
-          </a>
+          </button>
           <button
             type="button"
             className="navbar__toggle"
@@ -56,13 +60,16 @@ export default function Navbar() {
                 {link.label}
               </a>
             ))}
-            <a
-              href="#contact"
+            <button
+              type="button"
               className="btn btn--primary navbar__mobile-cta"
-              onClick={handleLinkClick}
+              onClick={() => {
+                handleLinkClick()
+                if (typeof onOpenWorkspace === 'function') onOpenWorkspace()
+              }}
             >
               Get Started
-            </a>
+            </button>
           </div>
         </div>
       )}
