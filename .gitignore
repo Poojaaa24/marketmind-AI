@@ -32,3 +32,31 @@ dist-ssr
 .DS_Store
 Thumbs.db
 desktop.ini
+
+
+# Python virtual environments
+venv/
+.venv/
+ml/venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Private uploaded business datasets
+ml/data/uploads/
+
+# Local database
+*.db
+*.sqlite
+*.sqlite3
+
+# Test and browser-generated output
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Generated build output
+dist/
+
