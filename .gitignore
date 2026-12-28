@@ -59,4 +59,8 @@ playwright/.cache/
 
 # Generated build output
 dist/
+@'
 
+# Generated Python visualizations
+ml/*.png
+'@ | Add-Content .gitignore
