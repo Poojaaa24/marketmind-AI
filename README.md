@@ -123,7 +123,7 @@ Backend tests:
 <img width="1907" height="910" alt="recommendations png" src="https://github.com/user-attachments/assets/37a65138-a3fe-4fee-bc17-0317c07388e4" />
 
 ### Business Reports
-<img width="1907" height="926" alt="reports png" src="https://github.com/user-attachments/assets/754e06f5-cead-46af-a629-48d14a475425" />
+<img width="1902" height="890" alt="image" src="https://github.com/user-attachments/assets/db526e2c-b553-4901-8eb4-074b48295bab" />
 
 ## 🔐 Security & Limitations
 
