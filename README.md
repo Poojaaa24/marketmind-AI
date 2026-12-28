@@ -105,6 +105,26 @@ Backend tests:
 .\ml\venv\Scripts\python.exe -m unittest discover -s ml/tests -v
 ```
 
+## 📸 Application Screenshots
+
+### Overview Dashboard
+<img width="1907" height="897" alt="overview png" src="https://github.com/user-attachments/assets/82d20470-6cf4-446e-a5b7-0af5d2379994" />
+
+### Sales Analytics
+<img width="1913" height="915" alt="analytics png" src="https://github.com/user-attachments/assets/2876217f-71d5-4ce5-a2a5-6638dc998ca0" />
+
+### Demand Forecasting
+<img width="1902" height="757" alt="forecasting png" src="https://github.com/user-attachments/assets/f0ffa38d-16a7-4126-bf56-7d4f19ba6937" />
+
+### Inventory Intelligence
+<img width="1915" height="740" alt="inventory png" src="https://github.com/user-attachments/assets/c8132ffb-8454-4e8f-886b-4c4297e7d8d6" />
+
+### Business Recommendations
+<img width="1907" height="910" alt="recommendations png" src="https://github.com/user-attachments/assets/37a65138-a3fe-4fee-bc17-0317c07388e4" />
+
+### Business Reports
+<img width="1907" height="926" alt="reports png" src="https://github.com/user-attachments/assets/754e06f5-cead-46af-a629-48d14a475425" />
+
 ## 🔐 Security & Limitations
 
 MarketMind AI is currently a local MVP and portfolio project.
